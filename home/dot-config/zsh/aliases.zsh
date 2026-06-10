@@ -11,8 +11,8 @@ alias l="lsd --long --classify --group-directories-first"
 alias la="lsd --long --almost-all --classify --group-directories-first"
 alias tree="eza --tree --long --icons --git"
 alias vi='nvim'
-alias k9s='~/bin/k9s-patched'
 alias tl='tail -f *(.om[1])'
+alias kubectl=kubecolor
 
 # fun
 alias boids='tarts boids'
@@ -39,3 +39,4 @@ alias -g NUL='>/dev/null 2>&1' # Redirect both stdout and stderr to /dev/null
 alias -g J='| jq' # Pipe to jq
 alias -g F='| fx' # Pipe to fx
 alias -g C='| pbcopy' # Copy output to clipboard (macOS)
+alias -g CNC='| ansifilter | pbcopy' # Copy output to clipboard without color

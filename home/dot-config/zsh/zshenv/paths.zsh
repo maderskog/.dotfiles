@@ -10,6 +10,7 @@ path=(
   "$HOME/.bun/bin"
   "$HOME/.cargo/bin"
   "$HOME/go/bin"
+  "$HOME"/.local/xonsh-env/xbin
   "/Applications/Postgres.app/Contents/Versions/latest/bin"
   "$HOME/Library/Application Support/JetBrains/Toolbox/scripts"
   # Homebrew path is typically added by 'brew shellenv'

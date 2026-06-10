@@ -5,6 +5,8 @@ source <(kubectl completion zsh)
 source <(op completion zsh)
 source <(docker completion zsh)
 
+compdef kubecolor=kubectl
+
 # Bun completions
 [[ -s "$HOME/.bun/_bun" ]] && source "$HOME/.bun/_bun"
 
