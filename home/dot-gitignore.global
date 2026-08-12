@@ -93,3 +93,5 @@ out/
 .aws/
 .gcloud/
 
+
+**/.claude/settings.local.json
