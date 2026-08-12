@@ -29,5 +29,7 @@ __pycache__/
 # ── Television — machine-local config ─────────────────────────────────
 **/television/agent-files.toml
 
-# ── Neovim — plugin lockfile, managed by Lazy ─────────────────────────
+# ── Neovim — plugin lockfile and generated config, managed by Lazy ────
 **/nvim/lazy-lock.json
+**/nvim/.neoconf.json
+**/nvim/lazyvim.json
