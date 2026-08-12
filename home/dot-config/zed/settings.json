@@ -7,6 +7,11 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": true,
+    "anthropic_retention": true
+  },
   "cli_default_open_behavior": "new_window",
   "project_panel": {
     "dock": "left",
@@ -25,20 +30,23 @@
     "tool_permissions": {
       "tools": {
         "terminal": {
+          "default": "allow",
           "always_allow": [
             {
-              "pattern": "^pnpm\\s+check(\\s|$)",
+              "pattern": "^pnpm\\s+check(\\s|$)"
             },
+            {
+              "pattern": "^git\\b"
+            }
           ],
         },
       },
     },
-    "use_modifier_to_send": false,
+    "use_modifier_to_send": true,
     "default_model": {
-      "provider": "copilot_chat",
-      "model": "gpt-5.4",
+      "provider": "lmstudio",
+      "model": "google/gemma-4-31b-qat",
       "enable_thinking": false,
-      "effort": "high",
     },
     "favorite_models": [],
     "model_parameters": [],
