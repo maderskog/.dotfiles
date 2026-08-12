@@ -8,9 +8,9 @@
 // from the command palette or from `Zed` application menu.
 {
   "telemetry": {
-    "diagnostics": true,
-    "metrics": true,
-    "anthropic_retention": true
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
   },
   "cli_default_open_behavior": "new_window",
   "project_panel": {
