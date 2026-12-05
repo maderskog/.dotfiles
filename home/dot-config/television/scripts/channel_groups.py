@@ -21,6 +21,7 @@ GROUPS = {
         "rtfm",
         "network-interfaces",
         "path",
+        "ports",
         "procs",
         "ssh-hosts",
         "tmux-sessions",
@@ -149,7 +150,9 @@ def print_preview(name: str) -> int:
 
 
 def usage() -> str:
-    return "usage: channel_groups.py list [core|code|infra|tooling|all] | preview CHANNEL"
+    return (
+        "usage: channel_groups.py list [core|code|infra|tooling|all] | preview CHANNEL"
+    )
 
 
 def main() -> int:

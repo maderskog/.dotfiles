@@ -1,0 +1,53 @@
+[metadata]
+name = "ports"
+description = '''Listening ports and the processes bound to them.
+
+The first source shows TCP listeners.
+The second source shows bound UDP sockets.
+The third source shows both.
+
+Legend
+★ all interfaces
+● localhost
+○ specific address
+
+Press `ctrl-s` to cycle sources.
+'''
+requirements = ["python3"]
+
+[source]
+command = [
+  "python3 ${XDG_CONFIG_HOME:-$HOME/.config}/television/scripts/ports.py list tcp",
+  "python3 ${XDG_CONFIG_HOME:-$HOME/.config}/television/scripts/ports.py list udp",
+  "python3 ${XDG_CONFIG_HOME:-$HOME/.config}/television/scripts/ports.py list all",
+]
+output = "localhost:{strip_ansi|split: :0}"
+ansi = true
+no_sort = true
+frecency = false
+
+[preview]
+command = "python3 ${XDG_CONFIG_HOME:-$HOME/.config}/television/scripts/ports.py preview_line '{strip_ansi}'"
+
+[keybindings]
+ctrl-k = "actions:kill"
+f2 = "actions:term"
+ctrl-o = "actions:open"
+
+[actions.kill]
+description = "Kill the process bound to the selected port (SIGKILL)"
+command = "python3 ${XDG_CONFIG_HOME:-$HOME/.config}/television/scripts/ports.py kill_line 9 '{strip_ansi}'"
+mode = "execute"
+
+[actions.term]
+description = "Terminate the process bound to the selected port (SIGTERM)"
+command = "python3 ${XDG_CONFIG_HOME:-$HOME/.config}/television/scripts/ports.py kill_line 15 '{strip_ansi}'"
+mode = "execute"
+
+[actions.open]
+description = "Open the selected port in a browser"
+command = "python3 ${XDG_CONFIG_HOME:-$HOME/.config}/television/scripts/ports.py open_line '{strip_ansi}'"
+mode = "fork"
+
+[ui]
+preview_panel = { header = "localhost:{strip_ansi|split: :0}" }
