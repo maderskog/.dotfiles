@@ -1,129 +1,326 @@
-tap "azure/kubelogin"
+tap "514-labs/tap"
+tap "alexsjones/llmfit", "https://github.com/AlexsJones/homebrew-llmfit"
+tap "anomalyco/tap"
+tap "ariga/tap"
+tap "azure/kubelogin", "https://github.com/Azure/homebrew-kubelogin"
+tap "c-bata/kube-prompt"
+tap "furkankly/tap"
+tap "gromgit/brewtils"
+tap "hcavarsan/kftray"
 tap "lusingander/tap"
+tap "manaflow-ai/cmux"
 tap "nikitabobko/tap"
+tap "oiwn/tap"
 tap "remotemobprogramming/brew"
+tap "supabase/tap", trusted: true
 tap "surrealdb/tap"
 tap "unisonweb/unison"
+# General-purpose data compression with high compression ratio
 brew "xz"
+# Zstandard is a real-time compression algorithm
 brew "zstd"
+# Browser automation CLI for AI agents
+brew "agent-browser"
+# Strip or convert ANSI codes into HTML, (La)Tex, RTF, or BBCode
+brew "ansifilter"
+# Microsoft Azure CLI 2.0
 brew "azure-cli"
+# Terminal bandwidth utilization tool
 brew "bandwhich"
+# Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
+# Multi-shell multi-command argument completer
 brew "carapace"
+# GNU CLISP, a Common Lisp implementation
 brew "clisp"
-brew "cmatrix"
+# Command-line tool to manage cert-manager
 brew "cmctl"
-brew "container", link: false
+# Create and run Linux containers using lightweight virtual machines
+brew "container"
+# Terminal countdown timer
 brew "countdown"
+# Command-line shell where you can execute Cypher against Neo4j
 brew "cypher-shell"
+# JSON, YAML, TOML, XML, and CSV query and modification tool
 brew "dasel"
+# Load/unload environment variables based on $PWD
 brew "direnv"
+# Terminal visual disk space navigator
+brew "diskonaut"
+# View disk space usage and delete unwanted data, fast
 brew "dua-cli"
+# Embeddable SQL OLAP Database Management System
 brew "duckdb"
+# Friendly and expressive shell
 brew "elvish"
+# Modern, maintained replacement for ls
+brew "eza"
+# Like neofetch, but much faster because written mostly in C
 brew "fastfetch"
+# Simple, fast and user-friendly alternative to find
 brew "fd"
+# Banner-like program prints strings as ASCII art
 brew "figlet"
+# Command-line tools for fly.io services
+brew "flyctl"
+# Terminal JSON viewer
 brew "fx"
+# Command-line fuzzy finder written in Go
 brew "fzf"
-brew "gemini-cli"
+# GitHub command-line tool
 brew "gh"
+# Distributed revision control system
 brew "git"
+# Syntax-highlighting pager for git and diff output
 brew "git-delta"
+# Quickly rewrite git repository history
 brew "git-filter-repo"
+# Render markdown on the CLI
 brew "glow"
+# GNU Privacy Guard (OpenPGP)
 brew "gnupg"
+# Version Control Visualization Tool
 brew "gource"
+# Ping, but with a graph
 brew "gping"
+# Graph visualization software from AT&T and Bell Labs
+brew "graphviz"
+# GitHub Markdown previewer
 brew "grip"
+# Tool for glamorous shell scripts
 brew "gum"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
+# Improved top (interactive process viewer)
 brew "htop"
+# User-friendly cURL replacement (command-line HTTP client)
 brew "httpie"
+# Simulates installing things but doesn't actually install anything
+brew "install-nothing"
+# Interactive computing in Python
 brew "ipython"
+# Git-compatible distributed version control system
 brew "jj"
+# Command-line pager for JSON data
 brew "jless"
+# TUI playground to experiment and play with jq
+brew "jqp"
+# Handy way to save and run project-specific commands
 brew "just"
+# Kubernetes CLI To Manage Your Clusters In Style!
 brew "k9s"
+# TUI for Kafka
 brew "kaskade"
+# Generic command-line non-JVM Apache Kafka producer and consumer
 brew "kcat"
+# Colorize your kubectl output
+brew "kubecolor"
+# Kubernetes command-line interface
 brew "kubernetes-cli"
+# Command-line utility to interact with linkerd
 brew "linkerd"
+# Rainbows and unicorns in your console!
 brew "lolcat"
+# Clone of ls with colorful output, file type icons, and more
 brew "lsd"
+# CLI for Mermaid library
+brew "mermaid-cli"
+# Terminal-based visual file manager
+brew "midnight-commander"
+# Run a Kubernetes cluster locally
 brew "minikube"
+# Polyglot runtime manager (asdf rust clone)
 brew "mise"
+# Deep clean and optimize your Mac
+brew "mole"
+# NCurses Disk Usage
 brew "ncdu"
-brew "neofetch"
+# Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
+# Port scanning utility for large networks
+brew "nmap"
+# Modern shell for the GitHub era
 brew "nushell"
+# Prompt theme engine for any shell
 brew "oh-my-posh"
+# Command-line tool to view objects (JSON/YAML/TOML) in TUI tree widget
+brew "otree"
+# Swiss-army knife of markup format conversion
+brew "pandoc"
+# CLI for Postgres with auto-completion and syntax highlighting
+brew "pgcli"
+# AI agent toolkit
+brew "pi-coding-agent"
+# Execute binaries from Python packages in isolated environments
 brew "pipx"
+# Terminal slideshow tool
 brew "presenterm"
+# Modern replacement for ps written in Rust
 brew "procs"
+# Cloud native development platform
 brew "pulumi"
+# File browser
 brew "ranger"
+# Search tool like grep and The Silver Searcher
 brew "ripgrep"
+# Extremely fast Python linter, written in Rust
 brew "ruff"
+# Smart session manager for the terminal
+brew "sesh"
+# Prints a steam locomotive if you type sl instead of ls
 brew "sl"
+# Generate type safe Go from SQL
 brew "sqlc"
+# Cross-shell prompt for astronauts
+brew "starship"
+# Use SQL to instantly query your cloud services
 brew "steampipe"
+# Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
+# Modern and pretty fancy file manager for the terminal
+brew "superfile"
+# TUI to view and query tabular files (CSV,TSV, Parquet, etc.)
+brew "tabiew"
+# Netcat-like tool over Tailscale's data plane, without its control plane
+brew "tailcat"
+# Interactive TUI for Homebrew
+brew "taproom"
+# Very fast implementation of tldr in Rust
 brew "tealdeer"
+# General purpose fuzzy finder TUI
+brew "television"
+# Terminal multiplexer
 brew "tmux"
+# Plugin manager for tmux
 brew "tpm"
+# Display directories as trees (with optional color/HTML output)
 brew "tree"
+# Command-line tool for sharing terminal over the web
 brew "ttyd"
+# Terminal UI OS (Terminal Multiplexer)
+brew "tuios"
+# Terminal spreadsheet multitool for discovering and arranging data
+brew "visidata"
+# Generator for LS_COLORS with support for multiple color themes
 brew "vivid"
+# Executes a program periodically, showing output fullscreen
 brew "watch"
+# Why is this running?
 brew "witr"
+# CLI for Git worktree management, designed for parallel AI agent workflows
+brew "worktrunk"
+# Blazing fast terminal file manager written in Rust, based on async I/O
 brew "yazi"
+# Process YAML, JSON, XML, CSV and properties documents from the CLI
 brew "yq"
+# Pluggable terminal workspace, with terminal multiplexer as the base feature
 brew "zellij"
+# Shell extension to navigate your filesystem faster
 brew "zoxide"
-brew "azure/kubelogin/kubelogin"
-brew "remotemobprogramming/brew/mob"
-brew "surrealdb/tap/surreal"
-brew "unisonweb/unison/unison-language"
+# Global DNS propagation checker TUI — watch a DNS record propagate across 34 public resolvers worldwide, on a world map in your terminal
+brew "514-labs/tap/dnsglobe", trusted: true
+# Terminal tool that right-sizes LLM models to your system hardware
+brew "alexsjones/llmfit/llmfit", trusted: true
+# The AI coding agent built for the terminal.
+brew "anomalyco/tap/opencode", trusted: true
+# A database toolkit
+brew "ariga/tap/atlas", trusted: true
+# A Kubernetes credential (exec) plugin implementing azure authentication
+brew "azure/kubelogin/kubelogin", trusted: true
+# An interactive kubernetes client featuring auto-complete using go-prompt.
+brew "c-bata/kube-prompt/kube-prompt", trusted: true
+# flyradar - Manage your Fly.io resources in style
+brew "furkankly/tap/flyradar", trusted: true
+# TUI application for managing multiple kubectl port-forward configurations
+brew "hcavarsan/kftray/kftui", trusted: true
+# Terminal Arts - Screen savers and visual effects for terminal
+brew "oiwn/tap/tarts", trusted: true
+# Swift handover for remote mobs using git. mob is a CLI tool written in GO. It keeps your master branch clean and creates WIP commits on mob-session branch.
+brew "remotemobprogramming/brew/mob", trusted: true
+# Supabase CLI
+brew "supabase/tap/supabase"
+# Command-line interface for SurrealDB and its components
+brew "surrealdb/tap/surreal", trusted: true
+# Unison [Language] and Codebase Manager
+brew "unisonweb/unison/unison-language", trusted: true
+# Command-line interface for 1Password
 cask "1password-cli"
+cask "nikitabobko/tap/aerospace"
+# Memory training application
 cask "anki"
+# Open source IDE for exploring and testing APIs
 cask "bruno"
+# Anthropic's official Claude AI desktop app
+cask "claude"
+# Terminal-based AI coding assistant
 cask "claude-code"
+# Ghostty-based terminal with vertical tabs and notifications for AI coding agents
+cask "cmux"
+# OpenAI's coding agent that runs in your terminal
 cask "codex"
-cask "container"
-cask "cursor"
+# Voice and text chat software
 cask "discord"
+# App to build and share containerised applications and microservices
 cask "docker-desktop"
+# Web browser
 cask "firefox"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
+# Git client for simultaneous branches on top of your existing workflow
 cask "gitbutler"
+# Desktop client for GitHub repositories
 cask "github"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
+# HTTP and GraphQL Client
 cask "insomnia"
+# Spot and merge differences in text and image files or folders
 cask "kaleidoscope"
+# Agent-centric IDE with spec-driven development
 cask "kiro"
-cask "linear-linear"
+# App to manage software development and track bugs
+cask "linear"
+# Code notebooks for Elixir developers
 cask "livebook"
+# Full TeX Live distribution with GUI applications
+cask "mactex"
+# Online collaborative whiteboard platform
 cask "miro"
+# Developer IDE or Management Environment for Neo4j instances
 cask "neo4j-desktop"
+# App to write, plan, collaborate, and get organised
 cask "notion"
+# Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
+# Collaboration platform for API development
 cask "postman"
+# HTTP client that helps testing and describing APIs
 cask "rapidapi"
+# System monitor for the menu bar
+cask "stats"
+# Mesh VPN based on WireGuard
 cask "tailscale-app"
+# Customizable timing of breaks
 cask "time-out"
+# Virtual machines UI using QEMU
 cask "utm"
+# Open-source code editor
 cask "visual-studio-code"
+# Rust-based terminal
 cask "warp"
+# Open-source markdown editor
 cask "zettlr"
+# Video communication and virtual meeting platform
 cask "zoom"
 vscode "aidan-gibson.river"
 vscode "aykutsarac.jsoncrack-vscode"
 vscode "bierner.markdown-mermaid"
 vscode "docker.docker"
 vscode "florinpatrascu.vscode-elixir-snippets"
-vscode "github.copilot"
-vscode "github.copilot-chat"
 vscode "grafana.grafana-alloy"
 vscode "jakebecker.elixir-ls"
 vscode "kkalita.dark-plus-elixir"
@@ -152,3 +349,5 @@ vscode "svelte.svelte-vscode"
 vscode "vortizhe.simple-ruby-erb"
 go "cmd/go"
 go "cmd/gofmt"
+uv "posting"
+npm "corepack"
